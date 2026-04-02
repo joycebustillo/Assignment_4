@@ -1,0 +1,144 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Django Content API",
+    "description": "Collection of relevant API endpoints for Articles and Jobs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List All Articles",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/articles/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "articles"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "source",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "is_premium",
+              "value": "false",
+              "disabled": true
+            },
+            {
+              "key": "ordering",
+              "value": "-created_at",
+              "disabled": true
+            },
+            {
+              "key": "page",
+              "value": "1",
+              "disabled": true
+            }
+          ]
+        },
+        "description": "Retrieve a paginated list of all articles with optional filtering, searching, and sorting"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Article Detail",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/articles/1/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "articles",
+            "1"
+          ]
+        },
+        "description": "Retrieve detailed information about a specific article by ID"
+      },
+      "response": []
+    },
+    {
+      "name": "List All Jobs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/jobs/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "jobs"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "location",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "ordering",
+              "value": "-created_at",
+              "disabled": true
+            },
+            {
+              "key": "page",
+              "value": "1",
+              "disabled": true
+            }
+          ]
+        },
+        "description": "Retrieve a paginated list of all job postings with optional filtering, searching, and sorting"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Job Detail",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/jobs/1/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "jobs",
+            "1"
+          ]
+        },
+        "description": "Retrieve detailed information about a specific job posting by ID"
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000",
+      "type": "string"
+    }
+  ]
+}
